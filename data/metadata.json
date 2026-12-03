@@ -1,0 +1,206 @@
+{
+  "total_interactions": 1201434,
+  "total_runs": 12,
+  "total_elapsed_sec": 24.044,
+  "args": {
+    "scenarios": [
+      "mixed",
+      "sabotage",
+      "opportunistic",
+      "camouflage",
+      "collaborative",
+      "on_off"
+    ],
+    "runs_per_scenario": 2,
+    "nodes": 100,
+    "duration": 1000.0,
+    "malicious_ratio": 0.3,
+    "selection_mode": "epsilon_greedy",
+    "epsilon": 0.3,
+    "seed": 42,
+    "workers": 6,
+    "output_dir": "data"
+  },
+  "runs": [
+    {
+      "run_id": 0,
+      "scenario": "mixed",
+      "seed": 42,
+      "num_interactions": 100518,
+      "malicious_interactions": 18229,
+      "attacking_interactions": 10204,
+      "topology": {
+        "attempts": 22.0,
+        "min_degree": 6.0,
+        "max_degree": 20.0,
+        "mean_degree": 12.0
+      },
+      "elapsed_sec": 3.699
+    },
+    {
+      "run_id": 1,
+      "scenario": "mixed",
+      "seed": 143,
+      "num_interactions": 100079,
+      "malicious_interactions": 15605,
+      "attacking_interactions": 10067,
+      "topology": {
+        "attempts": 24.0,
+        "min_degree": 5.0,
+        "max_degree": 27.0,
+        "mean_degree": 13.6
+      },
+      "elapsed_sec": 4.1
+    },
+    {
+      "run_id": 2,
+      "scenario": "sabotage",
+      "seed": 244,
+      "num_interactions": 99930,
+      "malicious_interactions": 15628,
+      "attacking_interactions": 15628,
+      "topology": {
+        "attempts": 6.0,
+        "min_degree": 5.0,
+        "max_degree": 21.0,
+        "mean_degree": 11.76
+      },
+      "elapsed_sec": 3.563
+    },
+    {
+      "run_id": 3,
+      "scenario": "sabotage",
+      "seed": 345,
+      "num_interactions": 99949,
+      "malicious_interactions": 14246,
+      "attacking_interactions": 14246,
+      "topology": {
+        "attempts": 7.0,
+        "min_degree": 5.0,
+        "max_degree": 18.0,
+        "mean_degree": 11.12
+      },
+      "elapsed_sec": 3.446
+    },
+    {
+      "run_id": 4,
+      "scenario": "opportunistic",
+      "seed": 446,
+      "num_interactions": 100000,
+      "malicious_interactions": 20182,
+      "attacking_interactions": 9420,
+      "topology": {
+        "attempts": 6.0,
+        "min_degree": 5.0,
+        "max_degree": 25.0,
+        "mean_degree": 13.72
+      },
+      "elapsed_sec": 4.339
+    },
+    {
+      "run_id": 5,
+      "scenario": "opportunistic",
+      "seed": 547,
+      "num_interactions": 100409,
+      "malicious_interactions": 20076,
+      "attacking_interactions": 9990,
+      "topology": {
+        "attempts": 10.0,
+        "min_degree": 5.0,
+        "max_degree": 26.0,
+        "mean_degree": 13.58
+      },
+      "elapsed_sec": 4.184
+    },
+    {
+      "run_id": 6,
+      "scenario": "camouflage",
+      "seed": 648,
+      "num_interactions": 99602,
+      "malicious_interactions": 15387,
+      "attacking_interactions": 6007,
+      "topology": {
+        "attempts": 2.0,
+        "min_degree": 5.0,
+        "max_degree": 20.0,
+        "mean_degree": 12.86
+      },
+      "elapsed_sec": 5.299
+    },
+    {
+      "run_id": 7,
+      "scenario": "camouflage",
+      "seed": 749,
+      "num_interactions": 100384,
+      "malicious_interactions": 15347,
+      "attacking_interactions": 6065,
+      "topology": {
+        "attempts": 2.0,
+        "min_degree": 5.0,
+        "max_degree": 21.0,
+        "mean_degree": 12.6
+      },
+      "elapsed_sec": 5.401
+    },
+    {
+      "run_id": 8,
+      "scenario": "collaborative",
+      "seed": 850,
+      "num_interactions": 99918,
+      "malicious_interactions": 14641,
+      "attacking_interactions": 10400,
+      "topology": {
+        "attempts": 4.0,
+        "min_degree": 5.0,
+        "max_degree": 24.0,
+        "mean_degree": 13.0
+      },
+      "elapsed_sec": 5.539
+    },
+    {
+      "run_id": 9,
+      "scenario": "collaborative",
+      "seed": 951,
+      "num_interactions": 100200,
+      "malicious_interactions": 15636,
+      "attacking_interactions": 10814,
+      "topology": {
+        "attempts": 1.0,
+        "min_degree": 5.0,
+        "max_degree": 24.0,
+        "mean_degree": 12.96
+      },
+      "elapsed_sec": 5.484
+    },
+    {
+      "run_id": 10,
+      "scenario": "on_off",
+      "seed": 1052,
+      "num_interactions": 99834,
+      "malicious_interactions": 16241,
+      "attacking_interactions": 7768,
+      "topology": {
+        "attempts": 7.0,
+        "min_degree": 5.0,
+        "max_degree": 19.0,
+        "mean_degree": 12.14
+      },
+      "elapsed_sec": 5.183
+    },
+    {
+      "run_id": 11,
+      "scenario": "on_off",
+      "seed": 1153,
+      "num_interactions": 100611,
+      "malicious_interactions": 15495,
+      "attacking_interactions": 7320,
+      "topology": {
+        "attempts": 10.0,
+        "min_degree": 5.0,
+        "max_degree": 18.0,
+        "mean_degree": 11.18
+      },
+      "elapsed_sec": 5.111
+    }
+  ]
+}
